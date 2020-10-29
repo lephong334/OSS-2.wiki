@@ -3,13 +3,14 @@ Email: lephong334@gmail.com
 
 Facebook: [Lê Phong](https://www.facebook.com/lephonga6/)
 
+- [x] 1m70
+- [x] Đẹp trai
+- [ ] Bạn gái
+
 Collab:
 ```
 @conheomauxanh - Châu Nguyễn
 ```
-- [x] 1m70
-- [x] Đẹp trai
-- [ ] Bạn gái
 
 
 Here is a cute picture. Have a nice day!
