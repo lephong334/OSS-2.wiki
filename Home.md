@@ -7,6 +7,10 @@ Collab:
 ```
 @conheomauxanh - Châu Nguyễn
 ```
+- [x] 1m70
+- [x] Đẹp trai
+- [ ] Bạn gái
+
 
 Here is a cute picture. Have a nice day!
 
